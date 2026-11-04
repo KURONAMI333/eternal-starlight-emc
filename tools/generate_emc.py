@@ -11,6 +11,13 @@ kuronami-mods/tools/emc_survey.py:
     SKIP 145, ? 37; pe_already_valued 72, prim_forced_zero 3
     (raw_aethersent, raw_amaramber, thermal_springstone).
 
+251 ids are written. The 4 crystal clusters and thioquartz_cluster are left
+unvalued (loot 4 shards, so any value prints), as are the 37 ?-class ids,
+the 5 smithing templates, oxidized_golem_steel_ingot and the 3 forced-zero
+ids. The 9:1 storage blocks and smelted stone are written alongside the
+primitives because their input sides alone cannot price them; see
+VALUE_DECISION.md rules 3, 6, 7.
+
 Only primitives are written here: items with no recipe (loot, plants, mined
 stone), plus the block self-loops listed in VALUE_DECISION.md rule 6 (the
 9:1 storage blocks that would otherwise print). Everything crafted from them
@@ -67,6 +74,7 @@ VALUES = [
     # Vine/plant band; compost 0.65 -> 8 x 10.23 = 81.8 per bone meal.
     ("crinoa", 8, "crinoa crop (8 = vine/pe band); 9 crinoa <-> bale; compost 0.65"),
     ("crinoa_bale", 72, "9 crinoa (72); bale self-loop, no print"),
+    ("white_yeti_fur", 16, "rabbit hide band (16); mob drop; colored furs derive via dye recipes"),
     ("blazing_starcore_block", 2304, "9 starcore (2304); mined self-drop (estimate, no recipe)"),
     ("blue_starlight_crystal_block", 2304, "9 blue_starlight_crystal_shard (2304); mined self-drop (estimate)"),
     ("red_starlight_crystal_block", 2304, "9 red_starlight_crystal_shard (2304); mined self-drop (estimate)"),
@@ -138,7 +146,7 @@ VALUES = [
     ("starcore_block", 2304, "9 starcore (2304); block self-loop"),
     ("starlit_diamond", 910, "diamond band (910 = 8192/9); block 9 -> 9, ore smelts 1:1"),
     ("starlit_diamond_block", 8190, "9 starlit_diamond (8190); block self-loop"),
-    ("unrealium_block", 2304, "9 unrealium_ingot at 256 (2304); block self-loop"),
+    ("unrealium_block", 2268, "9 unrealium_ingot at derived 252 (2268); block self-loop, matches PE derivation"),
     ("raw_flowglaze", 256, "prismarine shard band (256); smithing-upgrade ore drop"),
     # ---- crystals: shards carry value, clusters are unvalued ----------------
     ("blue_starlight_crystal_shard", 256, "prismarine shard band (256); trim material"),
@@ -244,8 +252,8 @@ VALUES = [
     ("stonett", 16, "sweet berries (16); compost 0.65"),
     ("sunset_thornbloom", 16, "sweet berries (16); compost 0.65"),
     ("twilvewyrm_herb", 16, "sweet berries (16); compost 0.65"),
-    ("velvetumoss", 16, "sweet berries (16); compost 0.65"),
-    ("velvetumoss_ball", 16, "sweet berries (16); compost 0.65"),
+    ("velvetumoss", 16, "sweet berries (16); compost 0.65; slime recipe needs 2 balls per 1"),
+    ("velvetumoss_ball", 32, "slime ball band (32); 1 ball -> 2 slime_ball (32) exactly, no print"),
     ("velvetumoss_villi", 16, "sweet berries (16); compost 0.65"),
     ("marimold_block", 16, "sweet berries (16); compost 0.65"),
     ("marimold_stem", 16, "sweet berries (16); compost 0.65"),
@@ -275,8 +283,8 @@ VALUES = [
     ("bouldershroom_stem", 32, "mushroom band (32); compost 0.65"),
     ("glowing_mushroom_stem", 32, "mushroom band (32); compost 0.65"),
     ("shining_mushroom_stem", 32, "mushroom band (32); compost 0.65"),
-    ("glowing_mushroom", 32, "mushroom band (32); compost 0.65"),
-    ("shining_mushroom", 32, "mushroom band (32); compost 0.65"),
+    ("glowing_mushroom", 16, "c:mushrooms tag band (16); compost 0.65; see VALUE_DECISION rule 8"),
+    ("shining_mushroom", 16, "c:mushrooms tag band (16); compost 0.65; see VALUE_DECISION rule 8"),
     # ---- decor / misc prims (vanilla band, mined or loot only) -----------
     ("alloy_furnace", 64, "furnace band (64); mined self-drop"),
     ("oxidized_alloy_furnace", 64, "furnace variant (64); boss loot"),

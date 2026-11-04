@@ -14,6 +14,11 @@
       },
       {
         "type": "projecte:item",
+        "emc_value": 16,
+        "id": "eternal_starlight:white_yeti_fur"
+      },
+      {
+        "type": "projecte:item",
         "emc_value": 2304,
         "id": "eternal_starlight:blazing_starcore_block"
       },
@@ -314,7 +319,7 @@
       },
       {
         "type": "projecte:item",
-        "emc_value": 2304,
+        "emc_value": 2268,
         "id": "eternal_starlight:unrealium_block"
       },
       {
@@ -824,7 +829,7 @@
       },
       {
         "type": "projecte:item",
-        "emc_value": 16,
+        "emc_value": 32,
         "id": "eternal_starlight:velvetumoss_ball"
       },
       {
@@ -944,12 +949,12 @@
       },
       {
         "type": "projecte:item",
-        "emc_value": 32,
+        "emc_value": 16,
         "id": "eternal_starlight:glowing_mushroom"
       },
       {
         "type": "projecte:item",
-        "emc_value": 32,
+        "emc_value": 16,
         "id": "eternal_starlight:shining_mushroom"
       },
       {

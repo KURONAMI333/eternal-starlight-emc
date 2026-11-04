@@ -1,0 +1,1262 @@
+{
+  "comment": "EMC for Eternal Starlight (NeoForge 1.21.1, ProjectE PE1.1.0). Hand-set primitives only; ProjectE derives the rest from recipes.",
+  "values": {
+    "before": [
+      {
+        "type": "projecte:item",
+        "emc_value": 8,
+        "id": "eternal_starlight:crinoa"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 72,
+        "id": "eternal_starlight:crinoa_bale"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 2304,
+        "id": "eternal_starlight:blazing_starcore_block"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 2304,
+        "id": "eternal_starlight:blue_starlight_crystal_block"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 2304,
+        "id": "eternal_starlight:red_starlight_crystal_block"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 4,
+        "id": "eternal_starlight:dusted_shard"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 1,
+        "id": "eternal_starlight:glimmerfly_bush"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 1,
+        "id": "eternal_starlight:glowing_night_sprouts"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 4,
+        "id": "eternal_starlight:glowing_nightfall_mud"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 2,
+        "id": "eternal_starlight:green_fantagrass"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 16,
+        "id": "eternal_starlight:springstone"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 16,
+        "id": "eternal_starlight:stellagmite"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 4,
+        "id": "eternal_starlight:toxite"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 16,
+        "id": "eternal_starlight:voidstone_spike"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 16,
+        "id": "eternal_starlight:starlit_lily_pad"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 4,
+        "id": "eternal_starlight:abysslate"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 4,
+        "id": "eternal_starlight:cryobysslate"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 4,
+        "id": "eternal_starlight:thermabysslate"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 128,
+        "id": "eternal_starlight:abyssal_magma_block"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 128,
+        "id": "eternal_starlight:cryobyssal_magma_block"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 128,
+        "id": "eternal_starlight:thermabyssal_magma_block"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 4,
+        "id": "eternal_starlight:dimslag"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 128,
+        "id": "eternal_starlight:tooth_of_hunger"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 16,
+        "id": "eternal_starlight:seeker_tentacle"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 32,
+        "id": "eternal_starlight:frozen_tube"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 256,
+        "id": "eternal_starlight:coldsnap"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 16,
+        "id": "eternal_starlight:grimstone"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 16,
+        "id": "eternal_starlight:cobbled_grimstone"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 16,
+        "id": "eternal_starlight:glowing_grimstone"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 16,
+        "id": "eternal_starlight:voidstone"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 16,
+        "id": "eternal_starlight:cobbled_voidstone"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 16,
+        "id": "eternal_starlight:glowing_voidstone"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 4,
+        "id": "eternal_starlight:radianite"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 4,
+        "id": "eternal_starlight:cobbled_radianite"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 4,
+        "id": "eternal_starlight:dusted_gravel"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 4,
+        "id": "eternal_starlight:mossy_dusted_gravel"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 4,
+        "id": "eternal_starlight:glowing_mossy_dusted_gravel"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 1,
+        "id": "eternal_starlight:nightfall_dirt"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 4,
+        "id": "eternal_starlight:nightfall_mud"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 1,
+        "id": "eternal_starlight:nightfall_podzol"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 1,
+        "id": "eternal_starlight:nightfall_grass_block"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 1,
+        "id": "eternal_starlight:fantasy_grass_block"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 1,
+        "id": "eternal_starlight:golden_grass_block"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 1,
+        "id": "eternal_starlight:tenacious_nightfall_grass_block"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 8,
+        "id": "eternal_starlight:fantasy_grass_carpet"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 1,
+        "id": "eternal_starlight:crystallized_sand"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 1,
+        "id": "eternal_starlight:twilight_sand"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 1,
+        "id": "eternal_starlight:eternal_ice"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 1,
+        "id": "eternal_starlight:haze_ice"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 1,
+        "id": "eternal_starlight:thin_eternal_ice"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 1,
+        "id": "eternal_starlight:glacite"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 1,
+        "id": "eternal_starlight:ashen_snow"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 1,
+        "id": "eternal_starlight:ashen_snowball"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 1,
+        "id": "eternal_starlight:icicle"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 21,
+        "id": "eternal_starlight:saltpeter_powder"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 189,
+        "id": "eternal_starlight:saltpeter_block"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 32,
+        "id": "eternal_starlight:malarite"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 288,
+        "id": "eternal_starlight:malarite_block"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 256,
+        "id": "eternal_starlight:starcore"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 2304,
+        "id": "eternal_starlight:starcore_block"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 910,
+        "id": "eternal_starlight:starlit_diamond"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 8190,
+        "id": "eternal_starlight:starlit_diamond_block"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 2304,
+        "id": "eternal_starlight:unrealium_block"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 256,
+        "id": "eternal_starlight:raw_flowglaze"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 256,
+        "id": "eternal_starlight:blue_starlight_crystal_shard"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 256,
+        "id": "eternal_starlight:red_starlight_crystal_shard"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 12,
+        "id": "eternal_starlight:red_crystal_moss_block"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 12,
+        "id": "eternal_starlight:blue_crystal_moss_block"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 12,
+        "id": "eternal_starlight:cave_moss_block"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 12,
+        "id": "eternal_starlight:cave_moss"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 16,
+        "id": "eternal_starlight:crystallum_coral"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 64,
+        "id": "eternal_starlight:crystallum_coral_block"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 16,
+        "id": "eternal_starlight:crystallum_coral_fan"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 16,
+        "id": "eternal_starlight:golden_coral"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 64,
+        "id": "eternal_starlight:golden_coral_block"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 16,
+        "id": "eternal_starlight:golden_coral_fan"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 16,
+        "id": "eternal_starlight:tentacles_coral"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 64,
+        "id": "eternal_starlight:tentacles_coral_block"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 16,
+        "id": "eternal_starlight:tentacles_coral_fan"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 1,
+        "id": "eternal_starlight:dead_crystallum_coral"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 4,
+        "id": "eternal_starlight:dead_crystallum_coral_block"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 1,
+        "id": "eternal_starlight:dead_crystallum_coral_fan"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 1,
+        "id": "eternal_starlight:dead_golden_coral"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 4,
+        "id": "eternal_starlight:dead_golden_coral_block"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 1,
+        "id": "eternal_starlight:dead_golden_coral_fan"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 1,
+        "id": "eternal_starlight:dead_tentacles_coral"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 4,
+        "id": "eternal_starlight:dead_tentacles_coral_block"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 1,
+        "id": "eternal_starlight:dead_tentacles_coral_fan"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 32,
+        "id": "eternal_starlight:thioquartz_shard"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 1,
+        "id": "eternal_starlight:amaramber_grass"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 1,
+        "id": "eternal_starlight:amaramber_grass_bush"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 1,
+        "id": "eternal_starlight:amethysia_grass"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 1,
+        "id": "eternal_starlight:blazebank_grass"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 1,
+        "id": "eternal_starlight:crescent_grass"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 1,
+        "id": "eternal_starlight:crystallized_lunar_grass"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 1,
+        "id": "eternal_starlight:glintgrass"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 1,
+        "id": "eternal_starlight:glowing_crescent_grass"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 1,
+        "id": "eternal_starlight:glowing_lunar_grass"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 1,
+        "id": "eternal_starlight:glowing_parasol_grass"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 1,
+        "id": "eternal_starlight:golden_grass"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 1,
+        "id": "eternal_starlight:lunar_grass"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 1,
+        "id": "eternal_starlight:night_sprouts"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 1,
+        "id": "eternal_starlight:parasol_grass"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 1,
+        "id": "eternal_starlight:scarlet_grass"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 1,
+        "id": "eternal_starlight:small_glowing_night_sprouts"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 1,
+        "id": "eternal_starlight:small_night_sprouts"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 1,
+        "id": "eternal_starlight:starlight_seagrass"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 1,
+        "id": "eternal_starlight:vividstalk"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 1,
+        "id": "eternal_starlight:wick_grass"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 1,
+        "id": "eternal_starlight:algaleaves"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 1,
+        "id": "eternal_starlight:hanging_algaleaves"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 2,
+        "id": "eternal_starlight:fantagrass"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 2,
+        "id": "eternal_starlight:blue_crystalfleur_vine"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 2,
+        "id": "eternal_starlight:red_crystalfleur_vine"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 2,
+        "id": "eternal_starlight:lunar_vine"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 2,
+        "id": "eternal_starlight:tenacious_vine"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 2,
+        "id": "eternal_starlight:torreya_vines"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 2,
+        "id": "eternal_starlight:sacred_lanternvine"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 2,
+        "id": "eternal_starlight:hanging_fantagrass"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 2,
+        "id": "eternal_starlight:tall_crescent_grass"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 2,
+        "id": "eternal_starlight:tall_gladespike"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 2,
+        "id": "eternal_starlight:tall_glowing_crescent_grass"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 2,
+        "id": "eternal_starlight:tall_golden_grass"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 2,
+        "id": "eternal_starlight:lunaris_cactus"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 1,
+        "id": "eternal_starlight:spiral_kelp"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 16,
+        "id": "eternal_starlight:abyssal_fruit"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 16,
+        "id": "eternal_starlight:blooming_shadegrieve"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 16,
+        "id": "eternal_starlight:bouldershroom"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 16,
+        "id": "eternal_starlight:carved_lunaris_cactus_fruit"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 16,
+        "id": "eternal_starlight:circulush"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 16,
+        "id": "eternal_starlight:dead_lunar_bush"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 16,
+        "id": "eternal_starlight:fantabud"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 16,
+        "id": "eternal_starlight:fantafern"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 16,
+        "id": "eternal_starlight:forgotten_nocturnal_millet"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 16,
+        "id": "eternal_starlight:gladespike"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 16,
+        "id": "eternal_starlight:gloreed"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 16,
+        "id": "eternal_starlight:glowing_lunar_bush"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 16,
+        "id": "eternal_starlight:glowlis"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 16,
+        "id": "eternal_starlight:green_fantabud"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 16,
+        "id": "eternal_starlight:green_fantafern"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 16,
+        "id": "eternal_starlight:jingling_pickle"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 16,
+        "id": "eternal_starlight:lumenstem"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 16,
+        "id": "eternal_starlight:luminis"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 16,
+        "id": "eternal_starlight:lunar_bush"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 16,
+        "id": "eternal_starlight:lunaris_cactus_fruit"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 16,
+        "id": "eternal_starlight:marimold"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 16,
+        "id": "eternal_starlight:mauve_fern"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 16,
+        "id": "eternal_starlight:moonlight_bush"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 16,
+        "id": "eternal_starlight:moonlight_duckweed"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 16,
+        "id": "eternal_starlight:moonlight_lily_pad"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 16,
+        "id": "eternal_starlight:nocturnal_millet"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 16,
+        "id": "eternal_starlight:orange_scarlet_bud"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 16,
+        "id": "eternal_starlight:orbflora"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 16,
+        "id": "eternal_starlight:purple_scarlet_bud"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 16,
+        "id": "eternal_starlight:red_scarlet_bud"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 16,
+        "id": "eternal_starlight:red_velvetumoss"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 16,
+        "id": "eternal_starlight:red_velvetumoss_villi"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 16,
+        "id": "eternal_starlight:sea_rosa"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 16,
+        "id": "eternal_starlight:shadegrieve"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 16,
+        "id": "eternal_starlight:stellafly_bush"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 16,
+        "id": "eternal_starlight:stonett"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 16,
+        "id": "eternal_starlight:sunset_thornbloom"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 16,
+        "id": "eternal_starlight:twilvewyrm_herb"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 16,
+        "id": "eternal_starlight:velvetumoss"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 16,
+        "id": "eternal_starlight:velvetumoss_ball"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 16,
+        "id": "eternal_starlight:velvetumoss_villi"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 16,
+        "id": "eternal_starlight:marimold_block"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 16,
+        "id": "eternal_starlight:marimold_stem"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 8,
+        "id": "eternal_starlight:crescentleaf"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 4,
+        "id": "eternal_starlight:banyin_roots"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 4,
+        "id": "eternal_starlight:blue_crystal_roots"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 4,
+        "id": "eternal_starlight:red_crystal_roots"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 4,
+        "id": "eternal_starlight:gloomcandle_root"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 64,
+        "id": "eternal_starlight:aurora_deer_steak"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 64,
+        "id": "eternal_starlight:ratlin_meat"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 64,
+        "id": "eternal_starlight:shadow_snail_meat"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 128,
+        "id": "eternal_starlight:nightfall_spider_eye"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 64,
+        "id": "eternal_starlight:rookfish"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 64,
+        "id": "eternal_starlight:luminaris"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 64,
+        "id": "eternal_starlight:luminofish"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 48,
+        "id": "eternal_starlight:starfire"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 32,
+        "id": "eternal_starlight:gleech_egg"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 64,
+        "id": "eternal_starlight:bouldershroom_block"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 64,
+        "id": "eternal_starlight:glowing_mushroom_block"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 64,
+        "id": "eternal_starlight:shining_mushroom_block"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 32,
+        "id": "eternal_starlight:bouldershroom_stem"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 32,
+        "id": "eternal_starlight:glowing_mushroom_stem"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 32,
+        "id": "eternal_starlight:shining_mushroom_stem"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 32,
+        "id": "eternal_starlight:glowing_mushroom"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 32,
+        "id": "eternal_starlight:shining_mushroom"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 64,
+        "id": "eternal_starlight:alloy_furnace"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 64,
+        "id": "eternal_starlight:oxidized_alloy_furnace"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 256,
+        "id": "eternal_starlight:golem_steel_jet"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 256,
+        "id": "eternal_starlight:oxidized_golem_steel_jet"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 1,
+        "id": "eternal_starlight:dusk_glass"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 64,
+        "id": "eternal_starlight:dusk_emitter"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 64,
+        "id": "eternal_starlight:dusk_light"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 64,
+        "id": "eternal_starlight:reinforced_dusk_light"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 4,
+        "id": "eternal_starlight:doomeden_bricks"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 64,
+        "id": "eternal_starlight:doomeden_light"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 256,
+        "id": "eternal_starlight:doomeden_keyhole"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 256,
+        "id": "eternal_starlight:redstone_doomeden_keyhole"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 1,
+        "id": "eternal_starlight:doomed_torch"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 1,
+        "id": "eternal_starlight:doomed_redstone_torch"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 64,
+        "id": "eternal_starlight:drying_rack"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 16,
+        "id": "eternal_starlight:starfire_bird_nest"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 64,
+        "id": "eternal_starlight:orbflora_light"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 64,
+        "id": "eternal_starlight:starcore_light"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 512,
+        "id": "eternal_starlight:battleaxe_pendant"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 512,
+        "id": "eternal_starlight:crescent_pendant"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 512,
+        "id": "eternal_starlight:warhammer_pendant"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 1024,
+        "id": "eternal_starlight:pearl_necklace"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 4096,
+        "id": "eternal_starlight:fungus_amulet"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 16,
+        "id": "eternal_starlight:book"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 1024,
+        "id": "eternal_starlight:wand_of_teleportation"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 32,
+        "id": "eternal_starlight:shivering_gel"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 32,
+        "id": "eternal_starlight:tenacious_petal"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 48,
+        "id": "eternal_starlight:soul_dew"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 256,
+        "id": "eternal_starlight:tangled_skull"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 16,
+        "id": "eternal_starlight:creteor_hide"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 96,
+        "id": "eternal_starlight:shadow_snail_shell"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 16,
+        "id": "eternal_starlight:nocturnal_millet_seeds"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 16,
+        "id": "eternal_starlight:pungency_fruit"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 16,
+        "id": "eternal_starlight:pungency_fruit_seeds"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 16,
+        "id": "eternal_starlight:lunar_berries"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 16,
+        "id": "eternal_starlight:crinoa_seeds"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 1,
+        "id": "eternal_starlight:scarlet_leaves_pile"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 192,
+        "id": "eternal_starlight:rookfish_air_sac"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 1,
+        "id": "eternal_starlight:lunar_reed"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 128,
+        "id": "eternal_starlight:rotten_flesh_jerky"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 16,
+        "id": "eternal_starlight:starlight_lily_pad"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 2048,
+        "id": "eternal_starlight:music_disc_deep_blue"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 2048,
+        "id": "eternal_starlight:music_disc_dusk_o_ereyesterday"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 2048,
+        "id": "eternal_starlight:music_disc_fake_light"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 2048,
+        "id": "eternal_starlight:music_disc_les_iles_du_ciel"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 2048,
+        "id": "eternal_starlight:music_disc_mechanical_fossil"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 2048,
+        "id": "eternal_starlight:music_disc_moonlight"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 2048,
+        "id": "eternal_starlight:music_disc_nest"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 2048,
+        "id": "eternal_starlight:music_disc_nest_ii"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 2048,
+        "id": "eternal_starlight:music_disc_optimized_option"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 2048,
+        "id": "eternal_starlight:music_disc_posterity"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 2048,
+        "id": "eternal_starlight:music_disc_profundity"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 2048,
+        "id": "eternal_starlight:music_disc_solaris"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 2048,
+        "id": "eternal_starlight:music_disc_stars_shining_upon_the_sea"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 2048,
+        "id": "eternal_starlight:music_disc_the_dark_side"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 2048,
+        "id": "eternal_starlight:music_disc_the_thorny_reign"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 2048,
+        "id": "eternal_starlight:music_disc_tranquility"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 2048,
+        "id": "eternal_starlight:music_disc_tranquility_ii"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 2048,
+        "id": "eternal_starlight:music_disc_viridescent"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 2048,
+        "id": "eternal_starlight:music_disc_wailing_well"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 2048,
+        "id": "eternal_starlight:music_disc_whisper_of_the_stars"
+      }
+    ]
+  }
+}

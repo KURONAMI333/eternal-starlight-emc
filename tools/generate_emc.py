@@ -320,7 +320,6 @@ VALUES = [
     ("rookfish_air_sac", 192, "goat horn (192); mob/fishing drop"),
     ("lunar_reed", 1, "plant band (1)"),
     ("rotten_flesh_jerky", 128, "apple band (128); bartering food; estimate"),
-    ("starlight_lily_pad", 16, "lily pad (16); fishing junk; estimate"),
     # ---- music discs (PRIM chest/boss loot) -------------------------------
     # PE1.1.0 values #minecraft:creeper_drop_music_discs at 2048. These are
     # the host's chestloot/boss music discs; same band, see VALUE_DECISION.

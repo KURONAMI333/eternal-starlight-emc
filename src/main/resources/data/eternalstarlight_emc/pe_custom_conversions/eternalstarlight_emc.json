@@ -1154,11 +1154,6 @@
       },
       {
         "type": "projecte:item",
-        "emc_value": 16,
-        "id": "eternal_starlight:starlight_lily_pad"
-      },
-      {
-        "type": "projecte:item",
         "emc_value": 2048,
         "id": "eternal_starlight:music_disc_deep_blue"
       },

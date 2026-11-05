@@ -14,7 +14,7 @@
       },
       {
         "type": "projecte:item",
-        "emc_value": 16,
+        "emc_value": 56,
         "id": "eternal_starlight:white_yeti_fur"
       },
       {
@@ -309,13 +309,23 @@
       },
       {
         "type": "projecte:item",
-        "emc_value": 910,
+        "emc_value": 8192,
         "id": "eternal_starlight:starlit_diamond"
       },
       {
         "type": "projecte:item",
-        "emc_value": 8190,
+        "emc_value": 73728,
         "id": "eternal_starlight:starlit_diamond_block"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 524,
+        "id": "eternal_starlight:cinder_brick"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 29,
+        "id": "eternal_starlight:deepsilver_nugget"
       },
       {
         "type": "projecte:item",
@@ -329,7 +339,7 @@
       },
       {
         "type": "projecte:item",
-        "emc_value": 252,
+        "emc_value": 256,
         "id": "eternal_starlight:deepsilver_ingot"
       },
       {
@@ -339,7 +349,7 @@
       },
       {
         "type": "projecte:item",
-        "emc_value": 252,
+        "emc_value": 450,
         "id": "eternal_starlight:amaramber_ingot"
       },
       {
@@ -374,22 +384,22 @@
       },
       {
         "type": "projecte:item",
-        "emc_value": 1024,
+        "emc_value": 1040,
         "id": "eternal_starlight:forge_armor_trim_smithing_template"
       },
       {
         "type": "projecte:item",
-        "emc_value": 1024,
+        "emc_value": 1040,
         "id": "eternal_starlight:keeper_armor_trim_smithing_template"
       },
       {
         "type": "projecte:item",
-        "emc_value": 1024,
+        "emc_value": 1816,
         "id": "eternal_starlight:twining_armor_trim_smithing_template"
       },
       {
         "type": "projecte:item",
-        "emc_value": 1024,
+        "emc_value": 1816,
         "id": "eternal_starlight:blooming_armor_trim_smithing_template"
       },
       {
@@ -524,22 +534,22 @@
       },
       {
         "type": "projecte:item",
-        "emc_value": 1,
+        "emc_value": 16,
         "id": "eternal_starlight:amaramber_grass"
       },
       {
         "type": "projecte:item",
-        "emc_value": 1,
+        "emc_value": 16,
         "id": "eternal_starlight:amaramber_grass_bush"
       },
       {
         "type": "projecte:item",
-        "emc_value": 1,
+        "emc_value": 16,
         "id": "eternal_starlight:amethysia_grass"
       },
       {
         "type": "projecte:item",
-        "emc_value": 1,
+        "emc_value": 16,
         "id": "eternal_starlight:blazebank_grass"
       },
       {
@@ -554,7 +564,7 @@
       },
       {
         "type": "projecte:item",
-        "emc_value": 1,
+        "emc_value": 16,
         "id": "eternal_starlight:glintgrass"
       },
       {
@@ -574,7 +584,7 @@
       },
       {
         "type": "projecte:item",
-        "emc_value": 1,
+        "emc_value": 16,
         "id": "eternal_starlight:golden_grass"
       },
       {
@@ -614,7 +624,7 @@
       },
       {
         "type": "projecte:item",
-        "emc_value": 1,
+        "emc_value": 16,
         "id": "eternal_starlight:vividstalk"
       },
       {
@@ -679,7 +689,7 @@
       },
       {
         "type": "projecte:item",
-        "emc_value": 2,
+        "emc_value": 16,
         "id": "eternal_starlight:tall_gladespike"
       },
       {
@@ -689,7 +699,7 @@
       },
       {
         "type": "projecte:item",
-        "emc_value": 2,
+        "emc_value": 16,
         "id": "eternal_starlight:tall_golden_grass"
       },
       {
@@ -699,7 +709,7 @@
       },
       {
         "type": "projecte:item",
-        "emc_value": 1,
+        "emc_value": 48,
         "id": "eternal_starlight:spiral_kelp"
       },
       {
@@ -714,7 +724,7 @@
       },
       {
         "type": "projecte:item",
-        "emc_value": 16,
+        "emc_value": 32,
         "id": "eternal_starlight:bouldershroom"
       },
       {
@@ -804,7 +814,7 @@
       },
       {
         "type": "projecte:item",
-        "emc_value": 16,
+        "emc_value": 32,
         "id": "eternal_starlight:marimold"
       },
       {
@@ -919,7 +929,7 @@
       },
       {
         "type": "projecte:item",
-        "emc_value": 8,
+        "emc_value": 16,
         "id": "eternal_starlight:crescentleaf"
       },
       {
@@ -939,7 +949,7 @@
       },
       {
         "type": "projecte:item",
-        "emc_value": 4,
+        "emc_value": 12,
         "id": "eternal_starlight:gloomcandle_root"
       },
       {
@@ -959,7 +969,7 @@
       },
       {
         "type": "projecte:item",
-        "emc_value": 128,
+        "emc_value": 260,
         "id": "eternal_starlight:nightfall_spider_eye"
       },
       {
@@ -1019,12 +1029,12 @@
       },
       {
         "type": "projecte:item",
-        "emc_value": 16,
+        "emc_value": 32,
         "id": "eternal_starlight:glowing_mushroom"
       },
       {
         "type": "projecte:item",
-        "emc_value": 16,
+        "emc_value": 32,
         "id": "eternal_starlight:shining_mushroom"
       },
       {

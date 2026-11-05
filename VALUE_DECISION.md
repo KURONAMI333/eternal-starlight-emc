@@ -115,9 +115,87 @@ diamond (c:gems/diamond) 8192, creeper_drop_music_discs 2048.
    derived ingot value (9 x 252 = 2268; the iron-nugget truncation the
    `EMC Exploit` warning for iron itself shows, 9 x 28 = 252). `golem_steel_jet` /
    `oxidized_golem_steel_jet` are mined jets at 256 (iron jet band).
-   `oxidized_golem_steel_ingot` is **unvalued**: its only entries are boss loot
-   and chest loot; it smelts into `golem_steel_ingot` 1:1, so valuing it would
-   double-count the alloy route.
+   `oxidized_golem_steel_ingot` is **valued** at 252 (2026-11-05 fix, agent
+   decision, not a user ruling): its only entries are boss loot
+   and chest loot, which is a source, not a reason to leave it unvalued, and
+   it smelts into `golem_steel_ingot` 1:1. Both halves are 252, so that smelt
+   is the no-print equality case (cf. rule 10 `velvetumoss_ball` 32 = 32);
+   the alloy route is non-vanilla and unread by ProjectE, so no path prints.
+   Oxidized is also the root of the whole oxidized derivative family
+   (bars / block / nugget / tiles / ...), which cannot derive from the golem
+   half because no golem -> oxidized recipe exists. The earlier
+   "double-count" reading (Goety rule 6 `jade_ore` -> `jade`) does not apply:
+   there the ore is a blacklist-forced intermediate and only the gem side
+   carries the tier; here oxidized is a distinct obtainable item that must
+   carry its own tier, and writing both halves makes the 1:1 smelt equal,
+   not profitable.
+
+   Metal roots added (all iron band, all ESTIMATE-free Vanilla band, except
+   the smithing templates below which are equilibria):
+
+   | root | value | why (band / equilibrium) |
+   |------|-------|------------------------|
+   | `deepsilver_ingot` | 252 | iron band 9x28; smelt inputs blacklisted, alloy non-vanilla |
+   | `aethersent_ingot` | 252 | iron band 9x28; `raw_aethersent` pe_forced_zero |
+   | `amaramber_ingot` | 252 | iron band 9x28; `raw_amaramber` pe_forced_zero |
+   | `thermal_springstone_ingot` | 252 | iron band 9x28; `thermal_springstone` pe_forced_zero |
+   | `golem_steel_ingot` | 252 | iron band 9x28; 1:1 smelt from oxidized (also 252), alloy non-vanilla |
+   | `oxidized_golem_steel_ingot` | 252 | iron band 9x28; boss/chest loot root of the oxidized family |
+   | `nebulaite` | 63 | 252/4: `raw_aethersent` x2 + deepslate x2 -> 4 (crafting_shaped) |
+   | `flowglaze_upgrade_smithing_template` | 5 | 4x`glacite_shard`(1) + `eternal_ice`(1) |
+   | `pungency_fruit_upgrade_smithing_template` | 140 | 4x`malarite`(32) + `nightfall_mud_bricks`(12) |
+   | `forge_armor_trim_smithing_template` | 1024 | 4x252 + `voidstone`(16) |
+   | `keeper_armor_trim_smithing_template` | 1024 | 4x252 + `grimstone`(16) |
+   | `twining_armor_trim_smithing_template` | 1024 | 4x252 + `grimstone`(16) |
+   | `blooming_armor_trim_smithing_template` | 1024 | 4x252 + `grimstone`(16) |
+   | `starfire_upgrade_smithing_template` | 3312 | 4x252 + `starcore_block`(2304) |
+
+   252 is the 9-exact form of the iron band (iron nugget 28 x 9). PE's own
+   defaults iron (`256` / nugget `28`) is the documented vanilla
+   `EMC Exploit` truncation; hand-writing 252 avoids that warning by
+   construction, which is what `emc_lint` A (`ratio_not_multiple`) requires
+   before this server run. It sits within 1.6% of the iron band the sibling
+   add-ons use (see the comparison table at the end of this file).
+14. **Smithing upgrade templates are valued at the duplication equilibrium.**
+   Every template has a 1 -> 2 duplication recipe
+   (`4*ingot(tag) + stone + template -> 2 templates`, crafting_shaped), so a
+   smaller value prints and a larger one over-prices the upgrade. The
+   equilibrium `V = 4*ingot + stone` is the only choice that both values
+   the template and does not print. The templates used to be left unvalued
+   (old rule 13, "estimated exclusion"); the duplication recipes carry a
+   real price anchor (4 ingots + stone), so they are ESTIMATE-free.
+   Valuing them also lets `smithing_transform` GEAR (flowglaze / starfire /
+   pungency upgrades) derive.
+15. **Still deliberately unvalued after the fix** (each documented with its
+   own reason; see rule 13 and the actual counts in `_docs/VERIFY.md`):
+   - `thermal_springstone_bricks` / `..._slab` / `..._stairs` / `..._wall`:
+     both recipes (crafting + stonecutting) take `thermal_springstone`
+     itself, which is pe_forced_zero. There is no ingot-side path for these
+     blocks, so ProjectE has no derivation path. They stay obtainable in
+     game but carry no value. (Same shape as the ORE_BLOCKs.)
+   - `torreya_campfire`: recipe takes `c:raw_materials/amaramber` (blacklisted
+     raw) + `torreya_logs` + `c:rods/wooden`. The blacklisted raw blocks PE
+     derivation. No PE path.
+   - `shadow_snail_pie`: shapeless takes `raw_amaramber` (blacklisted) +
+     `crinoa` + `cooked_shadow_snail_meat`. Same blocked input.
+   - `amaramber_candle` (raw + string), `amaramber_lantern` (candle + nuggets)
+     and `lunaris_cactus_fruit_lantern` (carved fruit + candle): all chain from
+     the blacklisted `c:raw_materials/amaramber` via the candle, so PE has no
+     derivation path for the whole chain.
+   - `raw_aethersent_block` / `raw_amaramber_block` / `raw_deepsilver_block`:
+     9:1 storage of the blacklisted raws themselves (value 0 by ProjectE's
+     own tags). Storage blocks of forced-zero items carry nothing.
+   - zero-floor slabs (`twilight_sandstone_slab`,
+     `cut_twilight_sandstone_slab`, `eternal_ice_brick_slab`,
+     `haze_ice_brick_slab`): their derivation is 1/2, and ProjectE floors
+     1/2 to 0 (documented in the `emc_lint` zero-floor findings). Not a
+     missing root; the items derive below 1 EMC.
+   - loot-only weapons with no recipe at all (13, e.g. `glistering_sword`,
+     `gravity_pickaxe`, `bow_of_blood`): boss/chest/barter loot only.
+     Goety rule 5 leaves loot-only stateful GEAR unwritten (it derives if
+     craftable; here nothing is craftable, so there is no derivation path
+     and no vanilla band to price them against without a pure ESTIMATE).
+     They stay obtainable in game but carry no value.
 8. **Mushrooms.** The host `c:mushrooms` tag (`data/c/tags/item/mushrooms.json`:
    glowing_mushroom, shining_mushroom, bouldershroom, marimold) matches the
    `c:mushrooms` member warning in the server log (`c:mushrooms => red/brown
@@ -149,30 +227,41 @@ diamond (c:gems/diamond) 8192, creeper_drop_music_discs 2048.
     - The 4 crystal clusters + `thioquartz_cluster` (rule 6).
     - `raw_aethersent`, `raw_amaramber`, `thermal_springstone` (forced to zero
       by ProjectE's own tags; prim_forced_zero).
-    - The 37 `?`-class ids (flare/cut_flare bricks and variants, doomeden odds
-      and ends except the mined blocks valued above, smithing templates,
+    - The 37 `?`-class ids EXCEPT the ones now priced by rules 7/14
+      (flare/cut_flare bricks and variants, doomeden odds
+      and ends except the mined blocks valued above,
       `starlight_silver_coin`, `starfire_bird_egg`, `rotten_ham`, `loot_bag`,
       `flesh_grinder`, `living_arm`, `shattered_sword_blade`,
       `butterfly_wings_amulet`, `broken_doomeden_bone`, `eye_of_doom`,
-      `chiseled_flare_pillar`, `blooming_armor_trim_smithing_template`,
-      `keeper_armor_trim_smithing_template`, and the 4 `?` music discs
+      `chiseled_flare_pillar`, and the 4 `?` music discs
       `music_disc_brisk`/`ether_rain`/`sacred_desert`/`spirit` which have no
       loot evidence in the jar): no recipe/loot/GEAR evidence.
     - Smithing templates (`flowglaze_upgrade_smithing_template`,
       `forge_armor_trim_smithing_template`,
       `pungency_fruit_upgrade_smithing_template`, `starfire_upgrade_smithing_template`,
-      `twining_armor_trim_smithing_template`): chest/boss loot; PE derives the
-      vanilla templates through their recipes, but these have an alloy/swift recipe
-      that is circular and no price anchor. Left unvalued (recorded as estimated
-      exclusion).
+      `twining_armor_trim_smithing_template`): NOW VALUED (rule 14, duplication
+      equilibrium). The old "estimated exclusion" is superseded.
     - `starlight_lily_pad`: `?`-class, no evidence (dropped in the first lint run
       after an A-finding proved the id does not exist in the host jar).
 
+## Metal-band comparison (siblings)
+
+| item | Hexerei | Goety | Theurgy | Eternal Starlight (new) |
+|------|---------|-------|---------|-------------------------|
+| iron anchor | 256 | 256 | 256 (gold 2048 via 8 iron->1 gold, copper 128) | 252 = 9 x 28 (9-exact iron band) |
+| hand metal tier | none (herbal host) | `jade` 512 ESTIMATE (gem band) | none (metals conversion lattice) | 6 ingots x 252 (THIS FIX) |
+| loot-only gear | `mushroom_witch_hat` unvalued (no recipe) | rule 5: stateful loot GEAR unwritten | n/a | 13 loot-only weapons unvalued (rule 15) |
+| smelting unity | n/a | n/a | n/a | `oxidized` <> `golem` both 252, 1:1 = equality |
+
+252 sits within 1.6% of the sibling iron band; the 9-exact form is required
+by `emc_lint` A (`ratio_not_multiple`) because these ingots have 9:1 nugget
+recipes, where PE's own iron (256 / 28) is the documented Exploit case.
+
 ## Checks run
 
-- `python3 tools/generate_emc.py --check` → `ok: 251 NeoForge ids`.
+- `python3 tools/generate_emc.py --check` → `ok: 265 NeoForge ids`.
 - `emc_lint.py` (survey + generated values + host + ProjectE jars):
-  - 1.21.1: **A = 0**; B = 206, of which 152 are composter `undecided` (no
+  - 1.21.1: **A = 0**; B = 208, of which 152 are composter `undecided` (no
     --neoforge reference jars passed; the vanilla cheapest route is the
     documented 21.00 from rule 5 and the values sit above it), 49 are
     split-recipe (stonecutting 1 -> 2 slabs, 1 -> 9 bale bunches; accepted, the
@@ -181,17 +270,16 @@ diamond (c:gems/diamond) 8192, creeper_drop_music_discs 2048.
     no byproduct in the jar, the same accepted reasoning as the Hexerei waxed
     pair) and 4 zero-floor (slab fractions 1/2 -> 0, documented as intended).
 - Server EXPL (headless dedicated server, `server-eternalstarlight-1211/`,
-  `/tmp/es_server_run4.log` + `/tmp/es_server_base2.log`):
+  `/tmp/es_server_run_new2.log`):
   - With the add-on: 6 `EMC Exploit` lines, of which 3 are vanilla
     pre-existing (iron nuggets, diorite+cobblestone->andesite, gold nuggets)
     and 3 are the `c:mushrooms` tag pair + velvetumoss_ball 32=32 equality
-    (both documented in rules 8 and 10).
-  - Without the add-on (add-on jar removed): 3 lines, all vanilla.
-  - The nova warnings are 0-vs-baseline identical except the 3 documented
-    new ones; no vanilla value is lowered (the baseline diff has no
-    `Existing values changed` class; values are added only).
+    (both documented in rules 8 and 10). No new exploit from the new roots;
+    in particular the golem/oxidized 1:1 smelt at 252 == 252 does not appear.
   - Parse errors: 0 (`Considering file eternalstarlight_emc:...` read cleanly).
-- `emc_survey.py --verify-values`: 251 host ids referenced, 0 missing.
+- Actual values (pregenerated_emc.json, 2350 total / 865 ES): see
+  `_docs/VERIFY.md` for the cross-table.
+- `emc_survey.py --verify-values`: 265 host ids referenced, 0 missing.
 - Build: `_tools/gw mod-127-eternal-starlight-emc build` exits 0.
 
 ## Known, not fixed here
@@ -207,7 +295,9 @@ diamond (c:gems/diamond) 8192, creeper_drop_music_discs 2048.
   alloy recipe type is not read by ProjectE, the alloy route never prints
   (its inputs derive above the output). If a future ProjectE reads alloy
   recipes, this rule must be re-checked.
-- Players get no EMC for crystal clusters, smithing templates, the 37 `?` items,
-  `oxidized_golem_steel_ingot` and `raw_aethersent`/`raw_amaramber`/
-  `thermal_springstone`; that is intentional (rules 7 and 13), and each of them
-  is still obtainable in game.
+- Players get no EMC for crystal clusters, thermal springstone bricks /
+  slabs / stairs / walls, `torreya_campfire`, `shadow_snail_pie`, the
+  `amaramber_candle` chain, raw blocks, zero-floor slabs and panes, the 13
+  loot-only weapons, `raw_aethersent`/`raw_amaramber`/`raw_deepsilver`/
+  `thermal_springstone` and the `?` items; that is intentional (rules 6, 13
+  and 15), and each of them is still obtainable in game.

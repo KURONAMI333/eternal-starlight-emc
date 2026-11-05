@@ -329,6 +329,76 @@
       },
       {
         "type": "projecte:item",
+        "emc_value": 252,
+        "id": "eternal_starlight:deepsilver_ingot"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 252,
+        "id": "eternal_starlight:aethersent_ingot"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 252,
+        "id": "eternal_starlight:amaramber_ingot"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 252,
+        "id": "eternal_starlight:thermal_springstone_ingot"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 252,
+        "id": "eternal_starlight:golem_steel_ingot"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 252,
+        "id": "eternal_starlight:oxidized_golem_steel_ingot"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 63,
+        "id": "eternal_starlight:nebulaite"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 5,
+        "id": "eternal_starlight:flowglaze_upgrade_smithing_template"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 140,
+        "id": "eternal_starlight:pungency_fruit_upgrade_smithing_template"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 1024,
+        "id": "eternal_starlight:forge_armor_trim_smithing_template"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 1024,
+        "id": "eternal_starlight:keeper_armor_trim_smithing_template"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 1024,
+        "id": "eternal_starlight:twining_armor_trim_smithing_template"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 1024,
+        "id": "eternal_starlight:blooming_armor_trim_smithing_template"
+      },
+      {
+        "type": "projecte:item",
+        "emc_value": 3312,
+        "id": "eternal_starlight:starfire_upgrade_smithing_template"
+      },
+      {
+        "type": "projecte:item",
         "emc_value": 256,
         "id": "eternal_starlight:blue_starlight_crystal_shard"
       },

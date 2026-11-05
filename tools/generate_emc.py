@@ -148,6 +148,49 @@ VALUES = [
     ("starlit_diamond_block", 8190, "9 starlit_diamond (8190); block self-loop"),
     ("unrealium_block", 2268, "9 unrealium_ingot at derived 252 (2268); block self-loop, matches PE derivation"),
     ("raw_flowglaze", 256, "prismarine shard band (256); smithing-upgrade ore drop"),
+    # ---- metal ingots (.root) ------------------------------------------
+    # Raws cannot carry the value: raw_aethersent / raw_amaramber are
+    # pe_forced_zero (c:raw_materials), raw_deepsilver is in
+    # c:raw_materials/deepsilver and its 6 ore blocks in c:ores/deepsilver,
+    # and thermal_springstone is pe_forced_zero (c:ores). Every smelt/blast
+    # into these ingots starts from a forced-zero input, and the alloy
+    # recipes (eternal_starlight:alloy) are non-vanilla and not read by
+    # ProjectE. So the ingot before value is the only source, and all
+    # crafted derivatives follow by ProjectE derivation (cf. how
+    # unrealium_block 2268 made ingot 252 derive).
+    ("deepsilver_ingot", 252, "iron band (252 = 9x28; deepsilver smelt inputs blacklisted, alloy non-vanilla, ingot is the only valued source"),
+    ("aethersent_ingot", 252, "iron band (252 = 9x28; raw_aethersent pe_forced_zero, ingot is the only valued source"),
+    ("amaramber_ingot", 252, "iron band (252 = 9x28; raw_amaramber pe_forced_zero, ingot is the only valued source"),
+    ("thermal_springstone_ingot", 252, "iron band (252 = 9x28; thermal_springstone pe_forced_zero, ingot is the only valued source"),
+    # golem_steel_ingot: the only vanilla inputs are oxidized_golem_steel_ingot
+    # (smelt/blast 1:1) plus the non-vanilla alloy route ProjectE does not
+    # read. Both halves are 252 (iron band), so the 1:1 smelt is the
+    # no-print equality case (cf. velvetumoss_ball 32=32). Oxidized has no
+    # recipe producer (boss/chest loot) and is itself the root of the whole
+    # oxidized derivative family (bars/block/nugget/tiles/...), which cannot
+    # derive from the golem half (no golem->oxidized recipe exists). Both
+    # halves carry the band; neither is derived from the other.
+    ("golem_steel_ingot", 252, "iron band (252 = 9x28; alloy non-vanilla, 1:1 smelt from oxidized (also 252) is no-print equality"),
+    ("oxidized_golem_steel_ingot", 252, "iron band (252 = 9x28; boss/chest loot root of the oxidized family, 1:1 smelt to golem (also 252) is no-print equality"),
+    # nebulaite = raw_aethersent x2 + deepslate x2 -> 4 (crafting_shaped).
+    # Raw is blacklisted, so the before value is the only source (252/4).
+    ("nebulaite", 63, "aethersent brick band (63 = 252/4); raw_aethersent blacklisted, before is the only source"),
+    # ---- smithing upgrade templates (1 -> 2 duplication recipes) -----------
+    # Template value V must satisfy V = (4*ingot + stone + V)/2, i.e.
+    # V = 4*ingot + stone. A smaller V prints (the conversion is cheaper
+    # than the template); a larger V makes the template price above its
+    # duplication cost. Setting V to the equilibrium is the only choice
+    # that both values the template and does not print.
+    # Values derive from the metal ingots above, so smithing_transform
+    # GEAR (flowglaze/starfire/pungency upgrades) derives once the
+    # template is valued.
+    ("flowglaze_upgrade_smithing_template", 5, "duplication equilibrium 4*glacite_shard + eternal_ice = 4*1+1 (iron-prefix tier)"),
+    ("pungency_fruit_upgrade_smithing_template", 140, "duplication equilibrium 4*malarite + nightfall_mud_bricks = 4*32+12"),
+    ("forge_armor_trim_smithing_template", 1024, "duplication equilibrium 4*deepsilver_ingot + voidstone = 4*252+16"),
+    ("keeper_armor_trim_smithing_template", 1024, "duplication equilibrium 4*deepsilver_ingot + grimstone = 4*252+16"),
+    ("twining_armor_trim_smithing_template", 1024, "duplication equilibrium 4*amaramber_ingot + grimstone = 4*252+16"),
+    ("blooming_armor_trim_smithing_template", 1024, "duplication equilibrium 4*amaramber_ingot + grimstone = 4*252+16"),
+    ("starfire_upgrade_smithing_template", 3312, "duplication equilibrium 4*thermal_springstone_ingot + starcore_block = 4*252+2304 (vanilla trim band 7497-57345)"),
     # ---- crystals: shards carry value, clusters are unvalued ----------------
     ("blue_starlight_crystal_shard", 256, "prismarine shard band (256); trim material"),
     ("red_starlight_crystal_shard", 256, "prismarine shard band (256); trim material"),
@@ -387,8 +430,9 @@ def check() -> list[str]:
         "blue_starlight_crystal_cluster", "red_starlight_crystal_cluster",
         "blooming_blue_starlight_crystal_cluster",
         "blooming_red_starlight_crystal_cluster", "thioquartz_cluster",
-        # forced to zero by ProjectE's own tags
-        "raw_aethersent", "raw_amaramber", "thermal_springstone",
+        # forced to zero by ProjectE's own tags (raws carry no value;
+        # the ingot before lines above are the valued sources instead)
+        "raw_aethersent", "raw_amaramber", "thermal_springstone", "raw_deepsilver",
         # already valued through vanilla tags (survey pe_already_valued)
         "banyin_log", "lunar_log", "torreya_log", "scarlet_log",
         "banyin_planks", "lunar_planks", "banyin_leaves", "lunar_leaves",

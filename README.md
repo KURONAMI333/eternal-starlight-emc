@@ -24,12 +24,12 @@ crafted: starlight shards in crystal clusters, deepsilver and unrealium in
 their ores, voidstone and radianite as smelted stone, crinoa vines that only
 grow. ProjectE cannot price any of those, so they read as 0 EMC.
 
-This mod writes the values that cannot be derived (251 hand-set values, priced
+This mod writes the values that cannot be derived (267 hand-set values, priced
 against the vanilla bands they stand in for: prismarine shards for starlight
 shards, amethyst for thioquartz, iron bands for the smelted metals, sweet
 berries for crinoa). Everything crafted from them is derived by ProjectE. The
-crystal clusters, smithing templates and the `?`-class loot with no price
-evidence are deliberately left out. See `VALUE_DECISION.md`.
+crystal clusters and the `?`-class loot with no price evidence are
+deliberately left out. See `VALUE_DECISION.md`.
 
 ## Build
 

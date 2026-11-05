@@ -11,12 +11,12 @@ kuronami-mods/tools/emc_survey.py:
     SKIP 145, ? 37; pe_already_valued 72, prim_forced_zero 3
     (raw_aethersent, raw_amaramber, thermal_springstone).
 
-251 ids are written. The 4 crystal clusters and thioquartz_cluster are left
+267 ids are written. The 4 crystal clusters and thioquartz_cluster are left
 unvalued (loot 4 shards, so any value prints), as are the 37 ?-class ids,
-the 5 smithing templates, oxidized_golem_steel_ingot and the 3 forced-zero
-ids. The 9:1 storage blocks and smelted stone are written alongside the
-primitives because their input sides alone cannot price them; see
-VALUE_DECISION.md rules 3, 6, 7.
+the 3 forced-zero ids and the pe_already_valued ids. The 9:1 storage
+blocks and smelted stone are written alongside the primitives because
+their input sides alone cannot price them; see VALUE_DECISION.md rules
+3, 6, 7.
 
 Only primitives are written here: items with no recipe (loot, plants, mined
 stone), plus the block self-loops listed in VALUE_DECISION.md rule 6 (the
@@ -45,7 +45,7 @@ Deliberately NOT valued (no line below, asserted by check()):
 - ?-class ids (37): no recipe/loot/GEAR evidence.
 - raw_aethersent, raw_amaramber, thermal_springstone: forced to zero by
   ProjectE's own tags (survey prim_forced_zero); writing them is futile.
-- music discs / smithing templates / gear without evidence: left out.
+  The 6 ingots carry the tier instead (VALUE_DECISION.md rules 7, 14).
 
 Usage: python3 tools/generate_emc.py [--check]
 """

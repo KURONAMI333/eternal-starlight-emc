@@ -10,15 +10,14 @@ Eternal Starlight adds its logs to vanilla's log tags, and ProjectE already pric
 
 **Starlight crystals.** The shards are 256, like a prismarine shard, and the blocks are 2304 (9 shards). The clusters are unvalued: mining one drops 4 shards, so a cluster value would print. That is the same reason ProjectE leaves vanilla amethyst buds unvalued.
 
-**Metals.** The ingot side carries the tier. Deepsilver's raws and ores are ProjectE-blacklisted, so `saltpeter_powder` is set at 21 so that every alloy and smelting path lands exactly on the derived ingot and never prints. The unrealium block is 2268 = 9 x 252, matching the derived ingot value.
+**Metals.** The ingot side carries the tier. Deepsilver's raws and ores are ProjectE-blacklisted, so `saltpeter_powder` is set at 21 so that every alloy and smelting path lands exactly on the derived ingot and never prints. The unrealium block is 2268 = 9 x 252, matching the derived ingot value. The smithing upgrade templates are set at their 1-to-2 duplication equilibrium (four ingots plus stone), so they are valued without printing.
 
 **Compostable plants.** Anything that composts into bone meal is priced so it cannot undercut vanilla's cheapest bone meal route: chance 0.3 plants are 1, chance 0.5 are 2, chance 0.65 plants are 16, and the mushroom blocks are 64.
 
 ## What is left out
 
 - Crystal clusters, for the shard reason above.
-- `oxidized_golem_steel_ingot`, which only smelts into `golem_steel_ingot`, so valuing it would double-count the alloy route.
-- The `?`-class loot (flare bricks, smithing templates, `loot_bag`, `flesh_grinder`, `eye_of_doom`, the four evidence-free music discs) whose reproduction path is only in Java code, so there is no recipe to anchor them to.
+- The `?`-class loot (flare bricks, `loot_bag`, `flesh_grinder`, `eye_of_doom`, the four evidence-free music discs) whose reproduction path is only in Java code, so there is no recipe to anchor them to.
 
 ## Compatibility
 

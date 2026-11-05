@@ -120,3 +120,14 @@ python3 tools/check_emc_safety.py --inject-tag forge:ingots   # FAIL (exit 1, �
 最安メンバーで解決するので、外から tag が増えるとバニラ側の値が黙って動く。
 `--inject-tag` は検出器自体が壊れていないことの対照（0 件の沈黙を安全と読まない）。
 
+### 2026-11-05 最終 JAR（アイコン込み）での再検証（統括）
+
+- 対象: `emc-for-eternal-starlight-0.1.0+neoforge-1.21.1.jar` SHA-256 `bef6f8f564f2c5fd6ead61cb6ca043490dda7b6a2484d67e1bdfcf9c8ba80a3a`。
+  前回検証時との差は `logoFile` と 64px アイコンの追加のみ（データ JSON は同一）。
+- 手順: 複製側 `_work/emc-four-20261105/server-eternalstarlight-1211` で `usePregenerated=false`、
+  `debugLogging=true`、既存 `pregenerated_emc.json` を削除し、stdin へ `reload`→`stop`。
+- 結果: `Considering file eternalstarlight_emc:pe_custom_conversions/eternalstarlight_emc.json`、
+  `Registered 2355 EMC values`（前回記録と同数）。アドオン由来の parse エラー 0。
+- runClient は実施しない（2026-11-05 本人裁定「EMC は数値だけなので実機確認は要らない」）。
+- 生ログ: `_work/emc-four-20261105/server-eternalstarlight-1211/verify-run-final.log`。
+

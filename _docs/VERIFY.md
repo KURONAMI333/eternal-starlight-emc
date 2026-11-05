@@ -79,3 +79,44 @@ AUTO 388→454（+66）、GEAR 45→108（+63）、PRIM 294→300（+6）、
 ### 共有側への変更（無いことの確認）
 
 - `_research/v1211-hosts/server/` は変更していない。`debugLogging` と `dumpToFile` の TRUE 化は複製側のみ。
+
+## 2026-11-05 再測定（bump2、バニラ値を下げない修正の後）
+
+上の 2350 件 / 265 id は最初のビルド（SHA-256 `c879a225...`）の記録。ホストの
+バニラ出力レシピでバニラ値が下がる問題を直した後、同じ複製サーバーで測り直した。
+
+- 使った jar: `emc-for-eternal-starlight-0.1.0+neoforge-1.21.1.jar`
+  （4915 B、SHA-256 `1a71ffe81d858c82e2d7fe25badcdb3c6ed6e71493459c1a9bf3220fdb2abc04`）
+- 手順: `mods/` に ProjectE + ホスト + 本アドオン、`config/ProjectE/mapping.toml` の
+  `usePregenerated = false` / `dumpToFile = false` のまま
+  `( sleep 40; echo reload; sleep 60; echo stop ) | sh run.sh nogui`。
+  PE1.1.0 は `reload` でしか再計算しないので、起動だけでは値が変わらない。
+- 結果: `Registered 2355 EMC values`（1 回目 2350 から +5）。`eternal_starlight:` 865 件。
+  `Failed to read conversions` 0。
+- A/B（`_work/emc-four-20261105/compare_sisters.py --ns eternal_starlight: --cell 1211`）:
+  baseline 1641 -> 2355、`removed 1, added 715`、`NON-ETERNAL_STARLIGHT differences: 0`。
+  残る 1 件は `smithing_trim` の合成スタック（`minecraft:iron_chestplate` +
+  `eternal_starlight:blooming`、7821 -> 1045）で、アドオンのパターンを持つ mod 内容。
+  理由と復元しない判断は `VALUE_DECISION.md` の rule 16。
+- `EMC Exploit` 6 件: vanilla 既存 3（iron nugget 252/256、diorite+cobblestone
+  ->andesite 17/16、gold nugget 2043/2048）+ `c:mushrooms` + `velvetumoss_ball`
+  32=32 + `cinder_brick` 592 -> 524（rule 16 の既知の印刷経路）。
+- 変更を戻したこと: `config/ProjectE/mapping.toml` は `usePregenerated = false` /
+  `dumpToFile = false`、`custom_emc.json` は `{"comment": "Use the in-game commands
+  to edit this file", "entries": []}`、`pregenerated_emc.json` はプローブ前の
+  ファイルへ復元（SHA-256 `220603964ba8caa...`）。サーバーは停止（`jps` に java なし、
+  port 25621 空き）。
+
+### 静的検査（毎回の変更後に実行する）
+
+```
+python3 tools/generate_emc.py --check          # ok: 267 NeoForge ids (exit 0)
+python3 tools/check_emc_safety.py              # OK: no aggregate tag ... (exit 0)
+python3 tools/check_emc_safety.py --inject-tag forge:ingots   # FAIL (exit 1, 検出できることの確認)
+```
+
+`check_emc_safety.py` は `values.before` と `conversions` の ingredient に、値の
+異なる tag が混ざっていないかを見る。tag を ingredient に使うと ProjectE は
+最安メンバーで解決するので、外から tag が増えるとバニラ側の値が黙って動く。
+`--inject-tag` は検出器自体が壊れていないことの対照（0 件の沈黙を安全と読まない）。
+
